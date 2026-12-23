@@ -2,7 +2,7 @@
   "version": 1,
   "counters": {
     "BUG": 21,
-    "FEAT": 67
+    "FEAT": 68
   },
   "issues": {
     "13": {
@@ -356,6 +356,10 @@
     "101": {
       "prefix": "FEAT",
       "number": 67
+    },
+    "103": {
+      "prefix": "FEAT",
+      "number": 68
     }
   }
 }
